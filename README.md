@@ -1,7 +1,7 @@
 # Projekt ZAB – zadanie 1 (wersja A), zbiór ka02 – część 3c (MNAR / tipping point)
 
 Zakres (osoba 4): scenariusz **MNAR** metodą *delta-adjustment* i **analiza punktu krytycznego** (tipping point)
-dla modelu ANCOVA `chg = b0 + b1*TRT + b2*Y_T1 + e`, wraz z interpretacją i wariantami dodatkowymi.
+dla modelu ANCOVA `chg = b0 + b1*TRT + b2*Y_T1 + e`, wraz z interpretacją.
 
 ## Zawartość
 - `czesc3c_mnar_tipping.ipynb` – notebook (Jupyter w VS Code), komórki z opisami
@@ -33,5 +33,5 @@ Parametry: `M = 500`, `SEED = 2012`, siatka δ od 0 do −2 co 0,1. Pełne uruch
 Gotowe do użycia w tabeli zbiorczej CC / MAR / MNAR i w raporcie:
 - `wyniki_3c/tipping_trt1.csv` – efekt, SE, CI, p, γ, λ dla każdego δ (w tym δ = 0 = MAR)
 - `wyniki_3c/podsumowanie_3c.csv`, `plausibility_delta.csv`, `tipping_ziarna.csv`
-- wykresy: `w_tipping_trt1.png`, `w_mapa_delta1_delta2.png`
+- wykresy: `w_tipping_trt1.png`, 
 - w notebooku funkcja `run_delta(delta, delta_group, m, seed)` zwraca pojedynczy wiersz wyników dla zadanego scenariusza.
