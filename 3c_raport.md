@@ -61,24 +61,11 @@ Jeśli brak wyników wynikał z tego, że leczenie nie działało lub miało sku
 Wniosek o efekcie leczenia jest zatem **odporny na łagodny, ale nie na umiarkowany pesymizm** wobec brakujących. Należy go raportować z zastrzeżeniem, że przy δ ≈ −0,7 CI obejmuje 0.
 Wartość δ nie jest estymowalna z danych. O jej realności musi rozstrzygać wiedza merytoryczna.
 
-## 5. Warianty dodatkowe
-**A. δ tylko w TRT=2** (pesymizm wobec efektu: δ > 0, kontrola radzi sobie lepiej): punkt krytyczny **δ₂\* ≈ 0,45** (0,24 sd CHG w TRT=1).
-Potrzebne przesunięcie jest mniejsze niż w TRT=1, bo w TRT=2 brakuje więcej danych (142/425 = 33%).
-Nachylenie wynosi ok. 0,34 na jednostkę δ wobec 0,22 w TRT=1. Wniosek jest bardziej wrażliwy na założenia dotyczące grupy kontrolnej.
 
-**B. to samo δ w obu grupach** (δ < 0): efekt rośnie, a nie maleje (od 0,538 do 0,763 przy δ = −2; `tipping_obie_grupy.csv`).
-Gorsze wyniki brakujących w obu grupach obniżają bardziej średnią kontroli (więcej braków), więc różnica grup się powiększa. Symetryczny pesymizm nie jest więc zachowawczy.
-Aby sprawdzić odporność, scenariusz musi być **asymetryczny**: gorsze wyniki w grupie leczonej i/lub lepsze w kontrolnej.
-
-**C. mapa δ₁ × δ₂** (`w_mapa_delta1_delta2.png`): granica istotności jest w przybliżeniu prostą. Efekt ≈ 0,538 + 0,223·δ₁ − 0,336·δ₂, więc obie asymetryczne korekty kumulują się.
-Np. połączenie δ₁ = −0,25 i δ₂ = 0,25 wystarcza, by zbliżyć się do granicy.
-
-![mapa](wyniki_3c/w_mapa_delta1_delta2.png)
-
-## 6. Ograniczenia
+## 5. Ograniczenia
 - δ jest stałe dla wszystkich brakujących w grupie, a rzeczywisty mechanizm może zależeć od y_t1 lub x1.
 - Model imputacyjny jest wspólny dla obu grup (wariant osobny dla grup: część osoby 5), a rozrzut CHG różni się między grupami (sd 1,88 vs 2,80).
 - Analiza wrażliwości nie dowodzi MAR ani MNAR, pokazuje tylko, jak daleko trzeba odejść od MAR, by zmienić wniosek.
 
-## 7. Pliki
-`wyniki_3c/`: `tipping_trt1.csv`, `tipping_trt2.csv`, `tipping_obie_grupy.csv`, `tipping_ziarna.csv`, `plausibility_delta.csv`, `mapa_p_delta1_delta2.csv`, `podsumowanie_3c.csv`, `wydruk_mnar_ka02.txt`, wykresy PNG.
+## 6. Pliki
+`wyniki_3c/`: `tipping_trt1.csv`,`tipping_ziarna.csv`, `plausibility_delta.csv`, `podsumowanie_3c.csv`, `wydruk_mnar_ka02.txt`, wykresy PNG.
